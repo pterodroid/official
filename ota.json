@@ -1,11 +1,17 @@
 {
-  "versionCode": 385,
-  "versionName": "1.0.285",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.285/Pterodroid-1.0.285.apk",
-  "sha256": "d62f2bbcdd9da04ca9aadc253cf25f08415cd8557e2118fb8b61609363eaf67e",
-  "sizeBytes": 30606798,
-  "publishedAt": "2026-11-24",
+  "versionCode": 391,
+  "versionName": "1.0.291",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.291/Pterodroid-1.0.291.apk",
+  "sha256": "a750f082779163bb33fb4f3a014c44a5a986121d827299f63f70f313f2121c5a",
+  "sizeBytes": 32391952,
+  "publishedAt": "2026-12-02",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: implement PWA install prompt and UI components",
-  "changelog": []
+  "releaseNotes": "Refactor server card components and remove unused tests",
+  "changelog": [
+    "Updated ServerPagesDrawer to improve layout and styling, including new address and node ID text functions.",
+    "Moved server status text logic to a separate function for better readability.",
+    "Removed deprecated PcHttpsServerTest and PcTlsManagerTest files.",
+    "Deleted unused environment files and Firebase function code related to GitHub OAuth.",
+    "Cleaned up package.json and .gitignore in functions directory."
+  ]
 }

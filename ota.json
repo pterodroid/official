@@ -1,11 +1,11 @@
 {
-  "versionCode": 398,
-  "versionName": "1.0.298",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.298/Pterodroid-1.0.298.apk",
-  "sha256": "5e472a592468b27e55c7872c20480e6faece2f67ac4a68553b27762c85e127b0",
-  "sizeBytes": 32515260,
+  "versionCode": 399,
+  "versionName": "1.0.299",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.299/Pterodroid-1.0.299.apk",
+  "sha256": "ee82a0234b4d889eaf957a122796b01ae9fd238b7dfbf8c62e92516115d850e4",
+  "sizeBytes": 32516108,
   "publishedAt": "2026-12-03",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: Enhance OTA functionality with auto-check conditions and update UI controls for download management",
+  "releaseNotes": "feat: Refactor UI components to use PteroBarLayout for improved layout management and consistency",
   "changelog": []
 }

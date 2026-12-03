@@ -1,11 +1,11 @@
 {
-  "versionCode": 403,
-  "versionName": "1.0.303",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.303/Pterodroid-1.0.303.apk",
-  "sha256": "aa91fa914bc5cd99ad026e180debc2bc7a3040cfa11c15bc442c5f1126769d3e",
-  "sizeBytes": 32544408,
+  "versionCode": 404,
+  "versionName": "1.0.304",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.304/Pterodroid-1.0.304.apk",
+  "sha256": "a940d77a5f4c6dcb3637e77d1af0adf38a928e09f89a68498b00599a26d43cfe",
+  "sizeBytes": 32546928,
   "publishedAt": "2026-12-03",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: Add Reports screen and integrate shake-to-report functionality",
+  "releaseNotes": "feat: Enhance bug reporting feature with screenshot options and localization updates",
   "changelog": []
 }

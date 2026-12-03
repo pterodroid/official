@@ -1,11 +1,11 @@
 {
-  "versionCode": 395,
-  "versionName": "1.0.295",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.295/Pterodroid-1.0.295.apk",
-  "sha256": "9a81ee0afa03aa510b6cff4e2bbdb1e9dbef3cf84d6d6bdf82bb1d72c324f8fe",
+  "versionCode": 396,
+  "versionName": "1.0.296",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.296/Pterodroid-1.0.296.apk",
+  "sha256": "7a96e4388e53e39cb36a85d967ae5f4f72ee5fb011c925c4fc9611b820ad58de",
   "sizeBytes": 32515260,
   "publishedAt": "2026-12-03",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "Refactor settings pages",
+  "releaseNotes": "feat: Add ProGuard rules for Moshi-reflected classes and enums to prevent R8 stripping",
   "changelog": []
 }

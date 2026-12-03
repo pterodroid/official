@@ -1,11 +1,20 @@
 {
-  "versionCode": 392,
-  "versionName": "1.0.292",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.292/Pterodroid-1.0.292.apk",
-  "sha256": "6b840876a37fac1763a67236d6fb3afb61f313b4a0b2f600ff9a04436253e49d",
-  "sizeBytes": 32441272,
+  "versionCode": 393,
+  "versionName": "1.0.293",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.293/Pterodroid-1.0.293.apk",
+  "sha256": "16ed558ddb1608ed49bafd8e18ae13bd432deb1028949b92e5a3169aef5e300b",
+  "sizeBytes": 32496996,
   "publishedAt": "2026-12-03",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "Refactor code structure for improved readability and maintainability",
-  "changelog": []
+  "releaseNotes": "Add crash file paths XML and unit tests for crash reporting functionality",
+  "changelog": [
+    "Created a new XML file for defining crash file paths.",
+    "Implemented comprehensive unit tests for the CrashReporter, covering:",
+    "JSON serialization and deserialization of crash records.",
+    "Redaction of sensitive information in crash reports.",
+    "Retention policy for crash records, ensuring the oldest record is removed after exceeding the limit.",
+    "Logger behavior for rotating log files and maintaining a ring buffer.",
+    "Notification suppression for rapid consecutive crashes.",
+    "Validation of crash report submissions to the API, handling various response scenarios."
+  ]
 }

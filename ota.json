@@ -1,11 +1,11 @@
 {
-  "versionCode": 397,
-  "versionName": "1.0.297",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.297/Pterodroid-1.0.297.apk",
-  "sha256": "f7d4294fbd8d46bbca6fb0fe4d389fcdc25bc02297bfdb4b55f3ca5a63c5be9f",
+  "versionCode": 398,
+  "versionName": "1.0.298",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.298/Pterodroid-1.0.298.apk",
+  "sha256": "5e472a592468b27e55c7872c20480e6faece2f67ac4a68553b27762c85e127b0",
   "sizeBytes": 32515260,
   "publishedAt": "2026-12-03",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: Implement Hydrodactyl support with path rewriting and update related classes",
+  "releaseNotes": "feat: Enhance OTA functionality with auto-check conditions and update UI controls for download management",
   "changelog": []
 }

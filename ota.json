@@ -1,20 +1,11 @@
 {
-  "versionCode": 402,
-  "versionName": "1.0.302",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.302/Pterodroid-1.0.302.apk",
-  "sha256": "eb22ebb58c64f4fb5245674a723000ba3bc9f8f9ed0cf8a4c27be03f652eae32",
-  "sizeBytes": 32526008,
+  "versionCode": 403,
+  "versionName": "1.0.303",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.303/Pterodroid-1.0.303.apk",
+  "sha256": "aa91fa914bc5cd99ad026e180debc2bc7a3040cfa11c15bc442c5f1126769d3e",
+  "sizeBytes": 32544408,
   "publishedAt": "2026-12-03",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: Implement bug reporting feature with shake detection",
-  "changelog": [
-    "Added BugReportSheet for submitting bug reports with optional screenshots.",
-    "Integrated ShakeDetector to trigger bug report sheet on device shake.",
-    "Updated UI components to reflect new bug report functionality.",
-    "Enhanced MainViewModel to manage loading states for server panels.",
-    "Refactored OtaCheckForUpdateCard to improve download progress display.",
-    "Introduced PullToRefresh functionality in ConnectionsScreen.",
-    "Updated string resources for bug report related texts in both Arabic and English.",
-    "Added unit tests for ShakeDetector and bug fingerprint generation."
-  ]
+  "releaseNotes": "feat: Add Reports screen and integrate shake-to-report functionality",
+  "changelog": []
 }

@@ -1,11 +1,11 @@
 {
-  "versionCode": 396,
-  "versionName": "1.0.296",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.296/Pterodroid-1.0.296.apk",
-  "sha256": "7a96e4388e53e39cb36a85d967ae5f4f72ee5fb011c925c4fc9611b820ad58de",
+  "versionCode": 397,
+  "versionName": "1.0.297",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.297/Pterodroid-1.0.297.apk",
+  "sha256": "f7d4294fbd8d46bbca6fb0fe4d389fcdc25bc02297bfdb4b55f3ca5a63c5be9f",
   "sizeBytes": 32515260,
   "publishedAt": "2026-12-03",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: Add ProGuard rules for Moshi-reflected classes and enums to prevent R8 stripping",
+  "releaseNotes": "feat: Implement Hydrodactyl support with path rewriting and update related classes",
   "changelog": []
 }

@@ -1,17 +1,11 @@
 {
-  "versionCode": 394,
-  "versionName": "1.0.294",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.294/Pterodroid-1.0.294.apk",
-  "sha256": "592147a039767b4f81875e7aa7ec60d165172d3c7ddbbce2f2b6c71dcc4d1500",
-  "sizeBytes": 32498876,
+  "versionCode": 395,
+  "versionName": "1.0.295",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.295/Pterodroid-1.0.295.apk",
+  "sha256": "9a81ee0afa03aa510b6cff4e2bbdb1e9dbef3cf84d6d6bdf82bb1d72c324f8fe",
+  "sizeBytes": 32515260,
   "publishedAt": "2026-12-03",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "Refactor settings screens to use reusable components for better consistency and maintainability",
-  "changelog": [
-    "Introduced `SettingsTitleBlock`, `SettingsHeader`, and `SettingsNavigationCard` components to standardize UI elements across settings screens.",
-    "Updated `AlertsScreen`, `AppearanceScreen`, `ConsoleSettingsScreen`, `IdeSettingsScreen`, `LiveTrackingScreen`, `UpdatesScreen`, and `SettingsScreen` to utilize new components.",
-    "Removed redundant code and improved readability by consolidating similar UI structures.",
-    "Added new string resources for OTA update states in both English and Arabic.",
-    "Created unit tests for settings-related components and OTA state handling."
-  ]
+  "releaseNotes": "Refactor settings pages",
+  "changelog": []
 }

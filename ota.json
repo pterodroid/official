@@ -1,20 +1,11 @@
 {
-  "versionCode": 405,
-  "versionName": "1.0.305",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.305/Pterodroid-1.0.305.apk",
-  "sha256": "9d6be7b5adc75136c00564cedb82f5d951b2959193ae5dd072db7bd50fe3c9f6",
-  "sizeBytes": 32591948,
+  "versionCode": 408,
+  "versionName": "1.0.308",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.308/Pterodroid-1.0.308.apk",
+  "sha256": "683fe02e53e00e8bddc64777e40415a9364c4fe7704ca216480dee4b5a100ad0",
+  "sizeBytes": 32554240,
   "publishedAt": "2026-12-04",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: Enhance UI and functionality across multiple screens",
-  "changelog": [
-    "Updated LiveTrackingScreen to improve padding handling with layout direction.",
-    "Refactored ReportsScreen to simplify padding logic.",
-    "Enhanced SettingsScreen with a reset settings feature, including confirmation dialog and build info display.",
-    "Improved UpdatesScreen layout with dynamic padding adjustments.",
-    "Added Arabic and English strings for new settings and upload features.",
-    "Introduced DeviceMediaRepository for media loading functionality.",
-    "Created PendingPickerStore for managing pending media picker state.",
-    "Implemented UploadSheet for file uploads with media selection and permission handling."
-  ]
+  "releaseNotes": "feat: Remove DeviceMediaRepository and UploadSheet components to streamline media handling",
+  "changelog": []
 }

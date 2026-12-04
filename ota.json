@@ -1,11 +1,18 @@
 {
-  "versionCode": 410,
-  "versionName": "1.0.310",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.310/Pterodroid-1.0.310.apk",
-  "sha256": "152a5c8c96861db20e3dd20289dcbf86499916aa989f3f9032a34bf98ea70ad5",
-  "sizeBytes": 32587872,
+  "versionCode": 411,
+  "versionName": "1.0.311",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.311/Pterodroid-1.0.311.apk",
+  "sha256": "a0127c8ee8c8de3f8a927988fc28dfe824c88424bd8c0a9091a8c8c61ede61ae",
+  "sizeBytes": 32611564,
   "publishedAt": "2026-12-04",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: Add panel sheet functionality and improve export/import screen interactions",
-  "changelog": []
+  "releaseNotes": "feat: Add diagnostics history feature with storage and UI components",
+  "changelog": [
+    "Implement DiagnosticsHistoryStore for managing diagnostics reports.",
+    "Create DiagnosticsHistoryScreen for displaying and interacting with the history.",
+    "Add localization strings for diagnostics history in Arabic and English.",
+    "Enhance OtaAutoCheckUnitTest with additional manual check scenarios.",
+    "Introduce unit tests for DiagnosticsHistoryStore to ensure persistence and functionality.",
+    "Develop UI tests for Diagnostics history and diagnostics screens to validate user interactions."
+  ]
 }

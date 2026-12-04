@@ -1,11 +1,22 @@
 {
-  "versionCode": 408,
-  "versionName": "1.0.308",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.308/Pterodroid-1.0.308.apk",
-  "sha256": "683fe02e53e00e8bddc64777e40415a9364c4fe7704ca216480dee4b5a100ad0",
-  "sizeBytes": 32554240,
+  "versionCode": 409,
+  "versionName": "1.0.309",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.309/Pterodroid-1.0.309.apk",
+  "sha256": "5f882f4e6766909cb7a74a912395718498000d526dca6e60828c53bcf6eb669d",
+  "sizeBytes": 32587872,
   "publishedAt": "2026-12-04",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: Remove DeviceMediaRepository and UploadSheet components to streamline media handling",
-  "changelog": []
+  "releaseNotes": "feat: Implement cloud sync management features",
+  "changelog": [
+    "Added CloudStatus and SyncScope enums to manage cloud sync states and scopes.",
+    "Introduced BackupSchedule enum for defining backup intervals.",
+    "Created SyncPolicy object to encapsulate sync-related logic and conditions.",
+    "Enhanced UserDisplayPicture and UserProfileCard components to display cloud sync status with animations.",
+    "Implemented SyncStatusPill composable for showing sync status and last backup time.",
+    "Updated AccountScreen and SecurityPrivacyScreen to handle cloud sync settings and display relevant information.",
+    "Added SyncManagementCard for managing cloud sync settings, including enabling/disabling sync and setting backup schedules.",
+    "Created unit tests for SyncPolicy to ensure correct behavior of sync logic.",
+    "Updated Firestore rules to support device backups and sync management.",
+    "Localized new strings for sync management in both Arabic and English."
+  ]
 }

@@ -1,11 +1,11 @@
 {
-  "versionCode": 420,
-  "versionName": "1.0.320",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.320/Pterodroid-1.0.320.apk",
-  "sha256": "8472496bba0f9ecf7c8c00f23950f7704028ba551520b377d7312555315ca068",
-  "sizeBytes": 32723324,
+  "versionCode": 421,
+  "versionName": "1.0.321",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.321/Pterodroid-1.0.321.apk",
+  "sha256": "ec83c6d208d860b7682890dcc3105e55469825d4672a5fa7ce589cca28469968",
+  "sizeBytes": 32740156,
   "publishedAt": "2026-12-05",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: Introduce rememberNowMillis function for consistent time tracking and update usages across screens",
+  "releaseNotes": "feat: Enhance device management with additional icons and update localization for active device status",
   "changelog": []
 }

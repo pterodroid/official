@@ -1,18 +1,11 @@
 {
-  "versionCode": 414,
-  "versionName": "1.0.314",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.314/Pterodroid-1.0.314.apk",
-  "sha256": "6365a2730b6c2c06d1dce0810ad88f138136d7a2433b3adf53220d0f88a5ac5e",
-  "sizeBytes": 32613656,
+  "versionCode": 415,
+  "versionName": "1.0.315",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.315/Pterodroid-1.0.315.apk",
+  "sha256": "f383cb1bb09786158bb3bb12be36c53e03725f627f7e3713e8cee040eb9bea52",
+  "sizeBytes": 32632252,
   "publishedAt": "2026-12-05",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: add screenshot blocking feature and update sync management UI",
-  "changelog": [
-    "Introduced a new preference for blocking screenshots in SecurityPreferences.",
-    "Added functionality to set and retrieve the block screenshots preference in MainViewModel.",
-    "Updated SecurityPrivacyScreen to include a toggle for blocking screenshots with appropriate UI elements.",
-    "Refactored AccountScreen, ServerListScreen, SetupCredentialsScreen, and SyncBackupScreen to navigate to Sync & Backup instead of Security & Privacy.",
-    "Enhanced SyncManagementCard to display sync status and allow immediate backup.",
-    "Updated Arabic and English string resources for new features and UI changes."
-  ]
+  "releaseNotes": "feat: Enhance panel management with icon and color customization features",
+  "changelog": []
 }

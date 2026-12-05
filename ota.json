@@ -1,15 +1,11 @@
 {
-  "versionCode": 418,
-  "versionName": "1.0.318",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.318/Pterodroid-1.0.318.apk",
-  "sha256": "e0b46a2cf07b9f337ed7fcd6cffad5d89330b2e8c2b4a8f58d71637c5fdadf85",
-  "sizeBytes": 32720320,
+  "versionCode": 420,
+  "versionName": "1.0.320",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.320/Pterodroid-1.0.320.apk",
+  "sha256": "8472496bba0f9ecf7c8c00f23950f7704028ba551520b377d7312555315ca068",
+  "sizeBytes": 32723324,
   "publishedAt": "2026-12-05",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: Implement QR login functionality with scanning and dialog screens",
-  "changelog": [
-    "Added QrLoginScreen.kt for handling QR login dialog with various states.",
-    "Implemented QrScanLoginScreen.kt for scanning QR codes and managing camera permissions.",
-    "Created unit tests for QrLoginCrypto to ensure encryption and decryption processes are functioning correctly."
-  ]
+  "releaseNotes": "feat: Introduce rememberNowMillis function for consistent time tracking and update usages across screens",
+  "changelog": []
 }

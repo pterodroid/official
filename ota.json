@@ -1,11 +1,11 @@
 {
-  "versionCode": 415,
-  "versionName": "1.0.315",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.315/Pterodroid-1.0.315.apk",
-  "sha256": "f383cb1bb09786158bb3bb12be36c53e03725f627f7e3713e8cee040eb9bea52",
-  "sizeBytes": 32632252,
+  "versionCode": 416,
+  "versionName": "1.0.316",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.316/Pterodroid-1.0.316.apk",
+  "sha256": "1f865fb44a3407a4710d27cf39d331f4008546035f935d9fee6c216f1c7d1a95",
+  "sizeBytes": 32635052,
   "publishedAt": "2026-12-05",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: Enhance panel management with icon and color customization features",
+  "releaseNotes": "Add startup control notice and related functionality for enhanced user experience",
   "changelog": []
 }

@@ -1,11 +1,11 @@
 {
-  "versionCode": 430,
-  "versionName": "1.0.330",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.330/Pterodroid-1.0.330.apk",
-  "sha256": "54e8ee61c0ade8aca3c360834d7f9197e78017b9f3fd4ca321882f8c69d42faf",
+  "versionCode": 431,
+  "versionName": "1.0.331",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.331/Pterodroid-1.0.331.apk",
+  "sha256": "68677912a59bbd4ab97a4eb76bcac6cacd6ba082a44fd86207aebfdb175fc76e",
   "sizeBytes": 32845379,
   "publishedAt": "2026-12-06",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: Add PageEval for evaluating bindings and conditions with unit tests",
+  "releaseNotes": "feat: Add PageFormat object for formatting various data types and JSON serialization",
   "changelog": []
 }

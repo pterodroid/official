@@ -1,24 +1,11 @@
 {
-  "versionCode": 423,
-  "versionName": "1.0.323",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.323/Pterodroid-1.0.323.apk",
-  "sha256": "5b462d72da0d81271af515c9feef85ff94852ca63b651bd06506cb772fcbb9f2",
-  "sizeBytes": 32757980,
+  "versionCode": 424,
+  "versionName": "1.0.324",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.324/Pterodroid-1.0.324.apk",
+  "sha256": "2d54c9a9eacc2b326be5bdda4801f8c9981c27977a6f0d299c3f3537c66a0f39",
+  "sizeBytes": 32845379,
   "publishedAt": "2026-12-06",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: Implement available ports dialog in NetworkScreen",
-  "changelog": [
-    "Added a dialog to display available ports when the allocation limit is reached.",
-    "Integrated loading state and error handling for available ports.",
-    "Updated UI to show a hint when the port limit is reached.",
-    "Refactored allocation assignment logic to handle explicit allocation IDs.",
-    "Removed the edit button from the panel title in PanelDetailScreen.",
-    "Added location icons next to server node IDs in ServerListScreen for better visual representation.",
-    "Added localized strings for \"Port limit reached\", \"Available ports\", and \"No free ports available\".",
-    "Implemented tests for listing available allocations and assigning allocations.",
-    "Added tests for database creation, deletion, and password rotation scenarios.",
-    "Added playServicesAuth dependency for authentication features.",
-    "Created QrSessionRules to manage session events based on active and started session IDs.",
-    "Added unit tests for QrSessionRules to ensure correct behavior."
-  ]
+  "releaseNotes": "Improved stability, bug fixes, and UI layout enhancements.",
+  "changelog": []
 }

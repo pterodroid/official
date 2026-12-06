@@ -1,18 +1,11 @@
 {
-  "versionCode": 435,
-  "versionName": "1.0.335",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.335/Pterodroid-1.0.335.apk",
-  "sha256": "05983ef44c0e6c33d997548aa2b38eb10b59b663c1afdb57d619962ac3746d78",
+  "versionCode": 436,
+  "versionName": "1.0.336",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.336/Pterodroid-1.0.336.apk",
+  "sha256": "b842dfeb984c7b1fee9b9280163c2429052f5f439fb54ae933766689298b8a00",
   "sizeBytes": 32845379,
   "publishedAt": "2026-12-06",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: Implement PageActionRunner and related classes for handling page actions",
-  "changelog": [
-    "Added PageActionRunner to manage user actions on pages with support for HTTP requests, navigation, and variable management.",
-    "Introduced PageConfirmation to handle user confirmations for sensitive actions.",
-    "Enhanced PageHttpBridge with a new send method for sending HTTP actions and handling responses.",
-    "Updated PageLimits to include new app-settings in forbidden headers.",
-    "Created unit tests for PageActionRunner and PageHttpBridge to ensure correct behavior and error handling.",
-    "Added new test cases for PageConfirmation to validate confirmation logic for various actions."
-  ]
+  "releaseNotes": "feat: Enhance Page Renderer with button support and update tests for new functionality",
+  "changelog": []
 }

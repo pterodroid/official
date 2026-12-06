@@ -1,17 +1,11 @@
 {
-  "versionCode": 433,
-  "versionName": "1.0.333",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.333/Pterodroid-1.0.333.apk",
-  "sha256": "998bf1235235ba3cde65397377bfc7a6adf4a92c98bc537cafed75c4f42c5b36",
+  "versionCode": 434,
+  "versionName": "1.0.334",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.334/Pterodroid-1.0.334.apk",
+  "sha256": "1b51f591e6a489a50f5b1a7abb01cfb4f4329479864bc157bdff352e74fab48d",
   "sizeBytes": 32845379,
   "publishedAt": "2026-12-06",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: Enhance PageRenderer with input components and validation rules",
-  "changelog": [
-    "Implemented various input components including text fields, switches, dropdowns, checkboxes, progress indicators, code blocks, tabs, charts, and images in PageRenderer.",
-    "Introduced PageInitials to compute initial values for inputs based on the \"initial\" field.",
-    "Added PageRules for input validation against rules such as required, numeric, min/max, and type checks.",
-    "Created unit tests for PageInitials and PageRules to ensure correct functionality and validation logic.",
-    "Developed UI tests for input components in PageRenderer to verify user interactions and state changes."
-  ]
+  "releaseNotes": "feat: Implement PageHttpBridge for secure HTTP actions with origin locking and response handling",
+  "changelog": []
 }

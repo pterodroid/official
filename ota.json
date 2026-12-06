@@ -1,11 +1,19 @@
 {
-  "versionCode": 437,
-  "versionName": "1.0.337",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.337/Pterodroid-1.0.337.apk",
-  "sha256": "73f8ece4640094f0f63f05abc6126078fc38ac6e6036291cab25961afe872aa3",
-  "sizeBytes": 32846331,
+  "versionCode": 438,
+  "versionName": "1.0.338",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.338/Pterodroid-1.0.338.apk",
+  "sha256": "d13c800b537c31f6086f378277c8fa4d931d0d98d72809120ecce9e6a61caf3a",
+  "sizeBytes": 32916543,
   "publishedAt": "2026-12-06",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: Implement page action handling with confirmation dialogs and state management",
-  "changelog": []
+  "releaseNotes": "feat: Implement page data loading and preview functionality",
+  "changelog": [
+    "Added PageDataLoader to manage loading and polling of page data sources.",
+    "Introduced PagePreviewFetcher for downloading page JSON without credentials.",
+    "Created PagePreviewDialog for developers to preview page JSON and validate it.",
+    "Enhanced PageSession to handle initial values and data loading states.",
+    "Updated AboutScreen to include a hidden developer entry for page preview.",
+    "Added unit tests for PageDataLoader and PagePreviewFetcher to ensure reliability.",
+    "Localized new strings for page preview functionality in Arabic and English."
+  ]
 }

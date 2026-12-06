@@ -1,11 +1,11 @@
 {
-  "versionCode": 436,
-  "versionName": "1.0.336",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.336/Pterodroid-1.0.336.apk",
-  "sha256": "b842dfeb984c7b1fee9b9280163c2429052f5f439fb54ae933766689298b8a00",
-  "sizeBytes": 32845379,
+  "versionCode": 437,
+  "versionName": "1.0.337",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.337/Pterodroid-1.0.337.apk",
+  "sha256": "73f8ece4640094f0f63f05abc6126078fc38ac6e6036291cab25961afe872aa3",
+  "sizeBytes": 32846331,
   "publishedAt": "2026-12-06",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: Enhance Page Renderer with button support and update tests for new functionality",
+  "releaseNotes": "feat: Implement page action handling with confirmation dialogs and state management",
   "changelog": []
 }

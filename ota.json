@@ -1,11 +1,11 @@
 {
-  "versionCode": 447,
-  "versionName": "1.0.347",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.347/Pterodroid-1.0.347.apk",
-  "sha256": "eb0cba0a0216516a9e96e1095d5606cf6bc9c06e4a19f39e6efad144f6c2a33b",
-  "sizeBytes": 32845383,
+  "versionCode": 448,
+  "versionName": "1.0.348",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.348/Pterodroid-1.0.348.apk",
+  "sha256": "17b3e4cbd2a5a722714637da4d418315a650fb99dce8ffacb554c53b7f4afdd6",
+  "sizeBytes": 32845379,
   "publishedAt": "2026-12-07",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "Remove deprecated JSON files and scripts related to command macros, expected errors, and validation checks. Clean up UI configuration by removing unused properties.",
+  "releaseNotes": "Refactor MainViewModel by removing unnecessary blank lines; remove PageBindingsUnitTest and add PanelPageClientUnitTest for API client testing",
   "changelog": []
 }

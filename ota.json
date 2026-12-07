@@ -1,19 +1,19 @@
 {
-  "versionCode": 438,
-  "versionName": "1.0.338",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.338/Pterodroid-1.0.338.apk",
-  "sha256": "d13c800b537c31f6086f378277c8fa4d931d0d98d72809120ecce9e6a61caf3a",
+  "versionCode": 439,
+  "versionName": "1.0.339",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.339/Pterodroid-1.0.339.apk",
+  "sha256": "2e5d0eef9f49e27c7ffba39c05d3694892ecb7a384ca9e502cd12b6d8f25148e",
   "sizeBytes": 32916543,
-  "publishedAt": "2026-12-06",
+  "publishedAt": "2026-12-07",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: Implement page data loading and preview functionality",
+  "releaseNotes": "feat: add native capabilities for app info and implement page catalog",
   "changelog": [
-    "Added PageDataLoader to manage loading and polling of page data sources.",
-    "Introduced PagePreviewFetcher for downloading page JSON without credentials.",
-    "Created PagePreviewDialog for developers to preview page JSON and validate it.",
-    "Enhanced PageSession to handle initial values and data loading states.",
-    "Updated AboutScreen to include a hidden developer entry for page preview.",
-    "Added unit tests for PageDataLoader and PagePreviewFetcher to ensure reliability.",
-    "Localized new strings for page preview functionality in Arabic and English."
+    "Introduced native capability `appInfo` to retrieve app version details.",
+    "Updated `PageLimits` to include `appInfo` in native capabilities.",
+    "Implemented `PageNativeRegistry` and `PageNativeCapabilities` for handling native calls.",
+    "Created `PageCatalog` and `PageCatalogParser` to manage and parse page catalogs.",
+    "Added tests for `PageNativeRegistry` and `PageCatalog` functionalities.",
+    "Updated documentation to reflect changes in native capabilities and permissions.",
+    "Added new JSON files for app info and server-related pages."
   ]
 }

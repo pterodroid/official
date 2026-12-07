@@ -1,5 +1,53 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 1,
-  "pages": []
+  "catalogVersion": 2,
+  "pages": [
+    {
+      "id": "command-macros",
+      "title": "Command macros",
+      "description": "",
+      "version": 1,
+      "minAppVersionCode": 0,
+      "scope": "server",
+      "permissions": [
+        "console.send"
+      ],
+      "size": 550,
+      "sha256": "622c0fba2da045fb83225f0af91adab5115a14286b291a69b0684027243ce694",
+      "signature": null,
+      "url": "command-macros.json"
+    },
+    {
+      "id": "quick-tools",
+      "title": "Quick tools",
+      "description": "",
+      "version": 1,
+      "minAppVersionCode": 0,
+      "scope": "server",
+      "permissions": [
+        "servers.read",
+        "power.send",
+        "console.send"
+      ],
+      "size": 1330,
+      "sha256": "cd29dfacfae7ef4fce75d82c2b03c75c06cf96fb8962707743feacc931fda767",
+      "signature": null,
+      "url": "quick-tools.json"
+    },
+    {
+      "id": "server-info",
+      "title": "Server info",
+      "description": "",
+      "version": 1,
+      "minAppVersionCode": 0,
+      "scope": "server",
+      "permissions": [
+        "servers.read"
+      ],
+      "size": 979,
+      "sha256": "b81d82fe987eb761c14469e629dac3cfb77600adfbd53df5d4b782b14543b915",
+      "signature": null,
+      "url": "server-info.json"
+    }
+  ]
 }

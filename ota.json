@@ -1,11 +1,11 @@
 {
-  "versionCode": 446,
-  "versionName": "1.0.346",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.346/Pterodroid-1.0.346.apk",
-  "sha256": "39721b5079cc75eb67b870226f2699ae3c3d35979104e9dd64bfbe1bd41e54e1",
-  "sizeBytes": 32942539,
+  "versionCode": 447,
+  "versionName": "1.0.347",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.347/Pterodroid-1.0.347.apk",
+  "sha256": "eb0cba0a0216516a9e96e1095d5606cf6bc9c06e4a19f39e6efad144f6c2a33b",
+  "sizeBytes": 32845383,
   "publishedAt": "2026-12-07",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: Implement global page entries and enhance PageViewScreen and SettingsScreen for navigation",
+  "releaseNotes": "Remove deprecated JSON files and scripts related to command macros, expected errors, and validation checks. Clean up UI configuration by removing unused properties.",
   "changelog": []
 }

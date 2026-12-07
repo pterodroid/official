@@ -1,11 +1,11 @@
 {
-  "versionCode": 448,
-  "versionName": "1.0.348",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.348/Pterodroid-1.0.348.apk",
-  "sha256": "17b3e4cbd2a5a722714637da4d418315a650fb99dce8ffacb554c53b7f4afdd6",
-  "sizeBytes": 32845379,
+  "versionCode": 450,
+  "versionName": "1.0.350",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.350/Pterodroid-1.0.350.apk",
+  "sha256": "04a233e663515a4bb903c57067dfbc4d73c52325bf036d69612634a43b14c36a",
+  "sizeBytes": 32312646,
   "publishedAt": "2026-12-07",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "Refactor MainViewModel by removing unnecessary blank lines; remove PageBindingsUnitTest and add PanelPageClientUnitTest for API client testing",
+  "releaseNotes": "feat: Add jmdns dependency and enhance QrScanLoginScreen with camera permission handling and QR scanning functionality",
   "changelog": []
 }

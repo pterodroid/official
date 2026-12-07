@@ -1,11 +1,11 @@
 {
-  "versionCode": 444,
-  "versionName": "1.0.344",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.344/Pterodroid-1.0.344.apk",
-  "sha256": "bf601c56efeb1b56bc6579953d67a90265781b2d8887eb82153ce46f20275458",
-  "sizeBytes": 32939799,
+  "versionCode": 445,
+  "versionName": "1.0.345",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.345/Pterodroid-1.0.345.apk",
+  "sha256": "002696cd394062c7540b43d295b22776c96e0f162f178ebf29169f5184d6acca",
+  "sizeBytes": 32942071,
   "publishedAt": "2026-12-07",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: Implement page permissions mapping and corresponding unit tests",
+  "releaseNotes": "feat: Add PageViewScreen and dashboard shortcuts for remote pages",
   "changelog": []
 }

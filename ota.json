@@ -1,20 +1,11 @@
 {
-  "versionCode": 441,
-  "versionName": "1.0.341",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.341/Pterodroid-1.0.341.apk",
-  "sha256": "2f99a2745263194298cc9f55ace8bc0d771117c261dfeed4448fe799c46cc50f",
+  "versionCode": 442,
+  "versionName": "1.0.342",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.342/Pterodroid-1.0.342.apk",
+  "sha256": "beb772ae1f2b591215bacd68851981fe7b94e3fa3b96128567bc8d60f464d3ef",
   "sizeBytes": 32939799,
   "publishedAt": "2026-12-07",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: Add Pages feature with remote page management",
-  "changelog": [
-    "Introduced PagesScreen for managing remote pages, including installation, updates, and removal.",
-    "Updated MainActivity to navigate to the new PagesScreen.",
-    "Enhanced RemoteUiConfig to support disabling specific pages and using bundled UI.",
-    "Implemented RemoteUiConfigValidator to handle new pages configuration.",
-    "Added MainViewModel methods for refreshing and managing page catalogs.",
-    "Updated AboutScreen to include a button for navigating to PagesScreen.",
-    "Added localization strings for the new Pages feature in both Arabic and English.",
-    "Created unit tests for RemoteUiConfig to validate pages configuration handling."
-  ]
+  "releaseNotes": "feat: Implement page signature verification and related unit tests",
+  "changelog": []
 }

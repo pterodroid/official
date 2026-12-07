@@ -38,5 +38,9 @@
   },
   "assets": {
     "announcementImageUrl": null
+  },
+  "pages": {
+    "disabled": [],
+    "useBundledUi": false
   }
 }

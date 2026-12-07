@@ -1,19 +1,11 @@
 {
-  "versionCode": 439,
-  "versionName": "1.0.339",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.339/Pterodroid-1.0.339.apk",
-  "sha256": "2e5d0eef9f49e27c7ffba39c05d3694892ecb7a384ca9e502cd12b6d8f25148e",
+  "versionCode": 440,
+  "versionName": "1.0.340",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.340/Pterodroid-1.0.340.apk",
+  "sha256": "f7ed8edfdd8ad4dd7e4a5b552eb17435404c1d828ca98818b37956a4e75184a8",
   "sizeBytes": 32916543,
   "publishedAt": "2026-12-07",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: add native capabilities for app info and implement page catalog",
-  "changelog": [
-    "Introduced native capability `appInfo` to retrieve app version details.",
-    "Updated `PageLimits` to include `appInfo` in native capabilities.",
-    "Implemented `PageNativeRegistry` and `PageNativeCapabilities` for handling native calls.",
-    "Created `PageCatalog` and `PageCatalogParser` to manage and parse page catalogs.",
-    "Added tests for `PageNativeRegistry` and `PageCatalog` functionalities.",
-    "Updated documentation to reflect changes in native capabilities and permissions.",
-    "Added new JSON files for app info and server-related pages."
-  ]
+  "releaseNotes": "feat: implement PageCatalogRepository and PageStore with caching and page management functionality",
+  "changelog": []
 }

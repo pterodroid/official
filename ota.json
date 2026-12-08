@@ -1,11 +1,11 @@
 {
-  "versionCode": 453,
-  "versionName": "1.0.353",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.353/Pterodroid-1.0.353.apk",
-  "sha256": "bfea007356d40988c14cc1df1d4ea4235ffe7a05a6a0928cf79400b3840492ec",
-  "sizeBytes": 18639199,
+  "versionCode": 454,
+  "versionName": "1.0.354",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.354/Pterodroid-1.0.354.apk",
+  "sha256": "4082eb069cd363a735da9e07bd7e8752fe3c66797aa82262076a6d66e8c68cd6",
+  "sizeBytes": 18643035,
   "publishedAt": "2026-12-08",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: Implement live monitoring feature with foreground service and user-configurable settings",
+  "releaseNotes": "feat: Enhance live monitoring with new alert settings and UI controls",
   "changelog": []
 }

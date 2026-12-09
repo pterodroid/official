@@ -1,22 +1,16 @@
 {
-  "versionCode": 461,
-  "versionName": "1.0.361",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.361/Pterodroid-1.0.361.apk",
-  "sha256": "83d1e2581b597e6aea2a3585cb4541e9d8c14cc825c053553316ba5ef23c51bc",
-  "sizeBytes": 17280615,
+  "versionCode": 462,
+  "versionName": "1.0.362",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.362/Pterodroid-1.0.362.apk",
+  "sha256": "fcf0a92217b7969a30636b968e9b88cc8d5b45a9d3fbd224acc7255c361978b1",
+  "sizeBytes": 18240186,
   "publishedAt": "2026-12-09",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: Implement server usage ranking and tracking",
+  "releaseNotes": "feat: Add MediaViewer component for displaying images, videos, and audio files",
   "changelog": [
-    "Added ServerUsageRanker to manage server usage scores with decay over time.",
-    "Introduced ServerUsageEntry data class to represent individual server usage records.",
-    "Implemented methods for recording server opens, calculating decayed scores, and encoding/decoding usage data.",
-    "Added unit tests for ServerUsageRanker to ensure correct functionality and edge case handling.",
-    "Integrated a search bar in ShareUploadScreen for server selection.",
-    "Added animations for search bar visibility and transitions.",
-    "Updated UI components to improve user experience during server selection.",
-    "Modified existing components to accommodate new search functionality.",
-    "Added new strings for logout actions and device card states in both Arabic and English.",
-    "Updated appearance settings strings for server display options."
+    "Implemented MediaViewer with support for zoomable images and video/audio playback.",
+    "Added TipCard component for displaying tips with dismiss functionality.",
+    "Introduced Tips utility for managing tip visibility.",
+    "Created unit tests for MediaKind detection, share upload summary, and tips functionality."
   ]
 }

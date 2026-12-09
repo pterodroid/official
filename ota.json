@@ -1,11 +1,11 @@
 {
-  "versionCode": 459,
-  "versionName": "1.0.359",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.359/Pterodroid-1.0.359.apk",
-  "sha256": "5c9d8deab580b0e2f3886ad1e1118c35f69a8a1f1706feb6b7dcfd76b54c3a39",
+  "versionCode": 460,
+  "versionName": "1.0.360",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.360/Pterodroid-1.0.360.apk",
+  "sha256": "da85ac4277559a2284079e4a0be8747adb12718238aacb3bca39ba710cde5da1",
   "sizeBytes": 17276103,
   "publishedAt": "2026-12-09",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: Enhance public IP functionality with geo-location data and UI updates",
+  "releaseNotes": "feat: Refactor DevicesScreen layout and enhance device information display",
   "changelog": []
 }

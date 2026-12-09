@@ -1,17 +1,11 @@
 {
-  "versionCode": 456,
-  "versionName": "1.0.356",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.356/Pterodroid-1.0.356.apk",
-  "sha256": "d6cef125ddd0f76655a637e8fbe02eb43154462614944d55383b5e8cdfa1364b",
-  "sizeBytes": 17253331,
+  "versionCode": 457,
+  "versionName": "1.0.357",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.357/Pterodroid-1.0.357.apk",
+  "sha256": "0d510df6bd092c4ddd1e7a6d3623cea090e2b29d65db6811ab707280d621d528",
+  "sizeBytes": 17274939,
   "publishedAt": "2026-12-09",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "Add backup file management and monitoring settings UI",
-  "changelog": [
-    "Introduced BackupFileCard for exporting and importing backup files with passcode protection.",
-    "Added MonitoringSettingsScreen to configure monitoring alerts and resource thresholds.",
-    "Updated string resources for new features and improved clarity.",
-    "Modified SyncPolicyUnitTest to include new backup schedule options.",
-    "Adjusted SyncBackupAndProfileOverlayUnitTest to reflect changes in user display picture rendering."
-  ]
+  "releaseNotes": "feat: Add muted servers functionality and UI for managing server alerts",
+  "changelog": []
 }

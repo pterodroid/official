@@ -1,21 +1,11 @@
 {
-  "versionCode": 458,
-  "versionName": "1.0.358",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.358/Pterodroid-1.0.358.apk",
-  "sha256": "77aca1567cd3f88797191f0b29e27e0d1f54fd259d916570648f446621206703",
-  "sizeBytes": 17275087,
+  "versionCode": 459,
+  "versionName": "1.0.359",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.359/Pterodroid-1.0.359.apk",
+  "sha256": "5c9d8deab580b0e2f3886ad1e1118c35f69a8a1f1706feb6b7dcfd76b54c3a39",
+  "sizeBytes": 17276103,
   "publishedAt": "2026-12-09",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: Add public IP retrieval and monitoring settings",
-  "changelog": [
-    "Implemented PublicIpLookup to fetch the public IP address and cache it for 5 minutes.",
-    "Enhanced QrLoginRepository to include IP address in user profile.",
-    "Added applyCloudMonitoring method in AlertPreferences to save monitoring settings.",
-    "Updated MainViewModel to handle cloud monitoring settings and sync with Firebase.",
-    "Modified UserProfileCard and DevicesScreen to display IP address where applicable.",
-    "Added Firestore rules to validate monitoring settings and IP address.",
-    "Created MonitoringCloudSettings to manage cloud view of alert settings.",
-    "Added unit tests for PublicIpLookup and MonitoringCloudSettings.",
-    "Updated localization files for new IP address strings and sync management subtitles."
-  ]
+  "releaseNotes": "feat: Enhance public IP functionality with geo-location data and UI updates",
+  "changelog": []
 }

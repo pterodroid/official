@@ -1,16 +1,14 @@
 {
-  "versionCode": 462,
-  "versionName": "1.0.362",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.362/Pterodroid-1.0.362.apk",
-  "sha256": "fcf0a92217b7969a30636b968e9b88cc8d5b45a9d3fbd224acc7255c361978b1",
-  "sizeBytes": 18240186,
+  "versionCode": 463,
+  "versionName": "1.0.363",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.363/Pterodroid-1.0.363.apk",
+  "sha256": "829d817f7712a3296a734d0a8421c30fa893259355c58a7d93391910730a49f8",
+  "sizeBytes": 18321346,
   "publishedAt": "2026-12-09",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: Add MediaViewer component for displaying images, videos, and audio files",
+  "releaseNotes": "Add unit tests for OfflineGameEngine and ServerPagesDrawer visibility",
   "changelog": [
-    "Implemented MediaViewer with support for zoomable images and video/audio playback.",
-    "Added TipCard component for displaying tips with dismiss functionality.",
-    "Introduced Tips utility for managing tip visibility.",
-    "Created unit tests for MediaKind detection, share upload summary, and tips functionality."
+    "Implement comprehensive unit tests for the OfflineGameEngine, covering tilt behavior, altitude overrides, speed multipliers, collision handling, obstacle spawning, and game state transitions.",
+    "Introduce unit tests for drawer visibility logic, validating alpha values and stranded target states based on offset and interaction states."
   ]
 }

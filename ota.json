@@ -1,11 +1,21 @@
 {
-  "versionCode": 457,
-  "versionName": "1.0.357",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.357/Pterodroid-1.0.357.apk",
-  "sha256": "0d510df6bd092c4ddd1e7a6d3623cea090e2b29d65db6811ab707280d621d528",
-  "sizeBytes": 17274939,
+  "versionCode": 458,
+  "versionName": "1.0.358",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.358/Pterodroid-1.0.358.apk",
+  "sha256": "77aca1567cd3f88797191f0b29e27e0d1f54fd259d916570648f446621206703",
+  "sizeBytes": 17275087,
   "publishedAt": "2026-12-09",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: Add muted servers functionality and UI for managing server alerts",
-  "changelog": []
+  "releaseNotes": "feat: Add public IP retrieval and monitoring settings",
+  "changelog": [
+    "Implemented PublicIpLookup to fetch the public IP address and cache it for 5 minutes.",
+    "Enhanced QrLoginRepository to include IP address in user profile.",
+    "Added applyCloudMonitoring method in AlertPreferences to save monitoring settings.",
+    "Updated MainViewModel to handle cloud monitoring settings and sync with Firebase.",
+    "Modified UserProfileCard and DevicesScreen to display IP address where applicable.",
+    "Added Firestore rules to validate monitoring settings and IP address.",
+    "Created MonitoringCloudSettings to manage cloud view of alert settings.",
+    "Added unit tests for PublicIpLookup and MonitoringCloudSettings.",
+    "Updated localization files for new IP address strings and sync management subtitles."
+  ]
 }

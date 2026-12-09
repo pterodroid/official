@@ -1,11 +1,22 @@
 {
-  "versionCode": 460,
-  "versionName": "1.0.360",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.360/Pterodroid-1.0.360.apk",
-  "sha256": "da85ac4277559a2284079e4a0be8747adb12718238aacb3bca39ba710cde5da1",
-  "sizeBytes": 17276103,
+  "versionCode": 461,
+  "versionName": "1.0.361",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.361/Pterodroid-1.0.361.apk",
+  "sha256": "83d1e2581b597e6aea2a3585cb4541e9d8c14cc825c053553316ba5ef23c51bc",
+  "sizeBytes": 17280615,
   "publishedAt": "2026-12-09",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: Refactor DevicesScreen layout and enhance device information display",
-  "changelog": []
+  "releaseNotes": "feat: Implement server usage ranking and tracking",
+  "changelog": [
+    "Added ServerUsageRanker to manage server usage scores with decay over time.",
+    "Introduced ServerUsageEntry data class to represent individual server usage records.",
+    "Implemented methods for recording server opens, calculating decayed scores, and encoding/decoding usage data.",
+    "Added unit tests for ServerUsageRanker to ensure correct functionality and edge case handling.",
+    "Integrated a search bar in ShareUploadScreen for server selection.",
+    "Added animations for search bar visibility and transitions.",
+    "Updated UI components to improve user experience during server selection.",
+    "Modified existing components to accommodate new search functionality.",
+    "Added new strings for logout actions and device card states in both Arabic and English.",
+    "Updated appearance settings strings for server display options."
+  ]
 }

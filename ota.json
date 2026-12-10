@@ -1,11 +1,18 @@
 {
-  "versionCode": 465,
-  "versionName": "1.0.365",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.365/Pterodroid-1.0.365.apk",
-  "sha256": "6684d66592d6931ab90db042bddbea65cdd2ca46ccb62e4453826acd65f5d575",
-  "sizeBytes": 18339310,
+  "versionCode": 466,
+  "versionName": "1.0.366",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.366/Pterodroid-1.0.366.apk",
+  "sha256": "3b3fce9aa218bb277b1ffbd4d008902bd83a59834d0524d8b9bcec94d41c46af",
+  "sizeBytes": 18402906,
   "publishedAt": "2026-12-10",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: Enhance main screen transition handling and add unit tests for server open transitions",
-  "changelog": []
+  "releaseNotes": "feat: Add Gemini AI integration with settings and analysis features",
+  "changelog": [
+    "Introduced Gemini AI settings screen for API key and model selection.",
+    "Implemented Gemini analysis dialog for displaying results and errors.",
+    "Added functionality to save, load, and clear Gemini API key.",
+    "Enhanced unit tests for Gemini API key handling and analysis processes.",
+    "Updated strings.xml with new localization entries for Gemini features.",
+    "Created new test cases for cloud restore functionality and Gemini model fetching."
+  ]
 }

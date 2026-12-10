@@ -1,14 +1,18 @@
 {
-  "versionCode": 463,
-  "versionName": "1.0.363",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.363/Pterodroid-1.0.363.apk",
-  "sha256": "829d817f7712a3296a734d0a8421c30fa893259355c58a7d93391910730a49f8",
-  "sizeBytes": 18321346,
-  "publishedAt": "2026-12-09",
+  "versionCode": 464,
+  "versionName": "1.0.364",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.364/Pterodroid-1.0.364.apk",
+  "sha256": "299934812cca17197dc0f7cff1b644fd62184a187aa77ba753511d9dc35e5cef",
+  "sizeBytes": 18339306,
+  "publishedAt": "2026-12-10",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "Add unit tests for OfflineGameEngine and ServerPagesDrawer visibility",
+  "releaseNotes": "Add network connectivity handling and unit tests",
   "changelog": [
-    "Implement comprehensive unit tests for the OfflineGameEngine, covering tilt behavior, altitude overrides, speed multipliers, collision handling, obstacle spawning, and game state transitions.",
-    "Introduce unit tests for drawer visibility logic, validating alpha values and stranded target states based on offset and interaction states."
+    "Implement NetworkConnectivity.kt to manage network state and connectivity changes.",
+    "Introduce ConnectivityDebouncer for debouncing online/offline signals.",
+    "Create ConsoleFullscreenUnitTest to validate fullscreen behavior during configuration changes.",
+    "Add LiveMonitorUnitTest to test live monitoring functionality and notification states.",
+    "Implement OfflinePanelAndNetworkUnitTest to verify offline behavior and error handling in the UI.",
+    "Add ServerOpenTransitionUnitTest to ensure correct transitions between server screens with animations."
   ]
 }

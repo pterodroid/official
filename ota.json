@@ -1,18 +1,11 @@
 {
-  "versionCode": 464,
-  "versionName": "1.0.364",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.364/Pterodroid-1.0.364.apk",
-  "sha256": "299934812cca17197dc0f7cff1b644fd62184a187aa77ba753511d9dc35e5cef",
-  "sizeBytes": 18339306,
+  "versionCode": 465,
+  "versionName": "1.0.365",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.365/Pterodroid-1.0.365.apk",
+  "sha256": "6684d66592d6931ab90db042bddbea65cdd2ca46ccb62e4453826acd65f5d575",
+  "sizeBytes": 18339310,
   "publishedAt": "2026-12-10",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "Add network connectivity handling and unit tests",
-  "changelog": [
-    "Implement NetworkConnectivity.kt to manage network state and connectivity changes.",
-    "Introduce ConnectivityDebouncer for debouncing online/offline signals.",
-    "Create ConsoleFullscreenUnitTest to validate fullscreen behavior during configuration changes.",
-    "Add LiveMonitorUnitTest to test live monitoring functionality and notification states.",
-    "Implement OfflinePanelAndNetworkUnitTest to verify offline behavior and error handling in the UI.",
-    "Add ServerOpenTransitionUnitTest to ensure correct transitions between server screens with animations."
-  ]
+  "releaseNotes": "feat: Enhance main screen transition handling and add unit tests for server open transitions",
+  "changelog": []
 }

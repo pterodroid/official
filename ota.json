@@ -1,19 +1,19 @@
 {
-  "versionCode": 468,
-  "versionName": "1.0.368",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.368/Pterodroid-1.0.368.apk",
-  "sha256": "ea3b84a72de9442a300f24880a812f07b07f0a471a78e037c8a2721136f30ab5",
-  "sizeBytes": 18439894,
+  "versionCode": 469,
+  "versionName": "1.0.369",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.369/Pterodroid-1.0.369.apk",
+  "sha256": "782ff672e85141e4e404ec99f84cf2f117c9cc37ce6daef772d75bdfb21fb690",
+  "sizeBytes": 18460426,
   "publishedAt": "2026-12-11",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: Implement Gemini chat functionality with view model and UI components",
+  "releaseNotes": "feat: Enhance Gemini settings screen with chat history functionality",
   "changelog": [
-    "Added GeminiChatViewModel to manage chat messages and interactions.",
-    "Created GeminiChatScreen for displaying chat interface and handling user input.",
-    "Introduced GeminiFailureText component for error handling and displaying relevant messages.",
-    "Enhanced ServersPairBarAndNavTest to include tests for chat functionality.",
-    "Updated ServersPairControllerUnitTest to accommodate new chat state.",
-    "Implemented chat message formatting and retry logic for error handling.",
-    "Added support for cooldown durations in error messages."
+    "Updated GeminiSettingsScreen to include a new chat history feature.",
+    "Replaced TextField for API key input with a BasicTextField for better customization.",
+    "Implemented chat history storage and management through ChatHistoryStore.",
+    "Added functionality to save, delete, and clear chat conversations.",
+    "Introduced UI elements for displaying chat history and managing API key visibility.",
+    "Updated string resources for new chat history features in both Arabic and English.",
+    "Added unit tests for chat history persistence and management."
   ]
 }

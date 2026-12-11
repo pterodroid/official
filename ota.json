@@ -1,22 +1,11 @@
 {
-  "versionCode": 470,
-  "versionName": "1.0.370",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.370/Pterodroid-1.0.370.apk",
-  "sha256": "5b64f23479da2270e819481e0c4a43c90ec5c07d093e9db1e1a546600541d0e2",
-  "sizeBytes": 18499174,
+  "versionCode": 471,
+  "versionName": "1.0.371",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.371/Pterodroid-1.0.371.apk",
+  "sha256": "724a909a154cec60df3e62e5f59270b9046cb341eb827e56b2dc3696ab107ea5",
+  "sizeBytes": 18483430,
   "publishedAt": "2026-12-11",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: Implement Gemini Power Tools for server power actions",
-  "changelog": [
-    "Added GeminiPowerTools.kt to handle server power actions including start, stop, restart, and kill.",
-    "Introduced functions to build server list text and resolve server actions.",
-    "Implemented execution logic for power actions with error handling.",
-    "Created GeminiChatFormat.kt for formatting chat messages and filtering.",
-    "Added ChatAttachSheet.kt for managing file attachments in chat.",
-    "Implemented unit tests for chat formatting and attachment functionalities.",
-    "Created GeminiChatFormatUnitTest.kt to test message filtering and formatting.",
-    "Added GeminiPowerToolsUnitTest.kt for testing server action resolution and execution.",
-    "Implemented GeminiUserNameUnitTest.kt for validating user name instruction formatting.",
-    "Added ServersPairSwipeUnitTest.kt to test swipe functionality in chat and server pages."
-  ]
+  "releaseNotes": "feat: Add TipCard component with dismiss functionality and tests",
+  "changelog": []
 }

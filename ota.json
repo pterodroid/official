@@ -1,11 +1,17 @@
 {
-  "versionCode": 471,
-  "versionName": "1.0.371",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.371/Pterodroid-1.0.371.apk",
-  "sha256": "724a909a154cec60df3e62e5f59270b9046cb341eb827e56b2dc3696ab107ea5",
-  "sizeBytes": 18483430,
+  "versionCode": 472,
+  "versionName": "1.0.372",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.372/Pterodroid-1.0.372.apk",
+  "sha256": "e576243b1ad8a5c19ce9d5870fbffafdf4b3d572d9d54a0d69ccc7862ac92bda",
+  "sizeBytes": 18507146,
   "publishedAt": "2026-12-11",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: Add TipCard component with dismiss functionality and tests",
-  "changelog": []
+  "releaseNotes": "feat: Add bottom sheets for actions, server actions, and filters",
+  "changelog": [
+    "Implemented ActionsBottomSheet for displaying action tiles and rows.",
+    "Created ServerActionsSheet for server management actions with dynamic enabling.",
+    "Developed ServerFilterSheet for sorting and filtering server statuses.",
+    "Added unit tests for file sharing rules and server filter logic.",
+    "Implemented UI tests for ActionsBottomSheet, ServerActionsSheet, ServerFilterSheet, and ServerSwitcherSheet."
+  ]
 }

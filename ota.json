@@ -1,19 +1,22 @@
 {
-  "versionCode": 469,
-  "versionName": "1.0.369",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.369/Pterodroid-1.0.369.apk",
-  "sha256": "782ff672e85141e4e404ec99f84cf2f117c9cc37ce6daef772d75bdfb21fb690",
-  "sizeBytes": 18460426,
+  "versionCode": 470,
+  "versionName": "1.0.370",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.370/Pterodroid-1.0.370.apk",
+  "sha256": "5b64f23479da2270e819481e0c4a43c90ec5c07d093e9db1e1a546600541d0e2",
+  "sizeBytes": 18499174,
   "publishedAt": "2026-12-11",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: Enhance Gemini settings screen with chat history functionality",
+  "releaseNotes": "feat: Implement Gemini Power Tools for server power actions",
   "changelog": [
-    "Updated GeminiSettingsScreen to include a new chat history feature.",
-    "Replaced TextField for API key input with a BasicTextField for better customization.",
-    "Implemented chat history storage and management through ChatHistoryStore.",
-    "Added functionality to save, delete, and clear chat conversations.",
-    "Introduced UI elements for displaying chat history and managing API key visibility.",
-    "Updated string resources for new chat history features in both Arabic and English.",
-    "Added unit tests for chat history persistence and management."
+    "Added GeminiPowerTools.kt to handle server power actions including start, stop, restart, and kill.",
+    "Introduced functions to build server list text and resolve server actions.",
+    "Implemented execution logic for power actions with error handling.",
+    "Created GeminiChatFormat.kt for formatting chat messages and filtering.",
+    "Added ChatAttachSheet.kt for managing file attachments in chat.",
+    "Implemented unit tests for chat formatting and attachment functionalities.",
+    "Created GeminiChatFormatUnitTest.kt to test message filtering and formatting.",
+    "Added GeminiPowerToolsUnitTest.kt for testing server action resolution and execution.",
+    "Implemented GeminiUserNameUnitTest.kt for validating user name instruction formatting.",
+    "Added ServersPairSwipeUnitTest.kt to test swipe functionality in chat and server pages."
   ]
 }

@@ -1,20 +1,19 @@
 {
-  "versionCode": 467,
-  "versionName": "1.0.367",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.367/Pterodroid-1.0.367.apk",
-  "sha256": "7afb2a1a4184adb68e83b093226b1fe7064cf0774c4b8a6a0e004ca65828f9ec",
-  "sizeBytes": 18413318,
+  "versionCode": 468,
+  "versionName": "1.0.368",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.368/Pterodroid-1.0.368.apk",
+  "sha256": "ea3b84a72de9442a300f24880a812f07b07f0a471a78e037c8a2721136f30ab5",
+  "sizeBytes": 18439894,
   "publishedAt": "2026-12-11",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: Enhance Notification Center with animated entries and age formatting",
+  "releaseNotes": "feat: Implement Gemini chat functionality with view model and UI components",
   "changelog": [
-    "Added animation for new notifications in NotificationCenterScreen.",
-    "Implemented a function to format notification age based on timestamp.",
-    "Updated NotificationHistoryCard to support animation and display formatted age.",
-    "Added Arabic and English translations for notification age strings.",
-    "Refactored ServerListScreen to improve UI layout and interaction.",
-    "Introduced GeminiGlow component for visual effects in UI.",
-    "Updated Firestore rules to validate Gemini settings.",
-    "Added unit tests for Gemini model filtering and log analysis."
+    "Added GeminiChatViewModel to manage chat messages and interactions.",
+    "Created GeminiChatScreen for displaying chat interface and handling user input.",
+    "Introduced GeminiFailureText component for error handling and displaying relevant messages.",
+    "Enhanced ServersPairBarAndNavTest to include tests for chat functionality.",
+    "Updated ServersPairControllerUnitTest to accommodate new chat state.",
+    "Implemented chat message formatting and retry logic for error handling.",
+    "Added support for cooldown durations in error messages."
   ]
 }

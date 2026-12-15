@@ -1,11 +1,11 @@
 {
-  "versionCode": 476,
-  "versionName": "1.0.376",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.376/Pterodroid-1.0.376.apk",
-  "sha256": "fe1fed66f7c43767889a3598fa68c2ac58c68a14ada02785a77545a35ecfca06",
-  "sizeBytes": 21359719,
+  "versionCode": 477,
+  "versionName": "1.0.377",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.377/Pterodroid-1.0.377.apk",
+  "sha256": "19b294930f26c2ddc645d3feef68d5338187c161e75990d5580dafbc739a7aa1",
+  "sizeBytes": 22208375,
   "publishedAt": "2026-12-15",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: enhance PullUpIndicator with customizable icons and improved animation logic",
+  "releaseNotes": "Merge branches 'main' and 'main' of https://github.com/pterodroid/codebase",
   "changelog": []
 }

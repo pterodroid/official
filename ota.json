@@ -1,17 +1,21 @@
 {
-  "versionCode": 472,
-  "versionName": "1.0.372",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.372/Pterodroid-1.0.372.apk",
-  "sha256": "e576243b1ad8a5c19ce9d5870fbffafdf4b3d572d9d54a0d69ccc7862ac92bda",
-  "sizeBytes": 18507146,
-  "publishedAt": "2026-12-11",
+  "versionCode": 474,
+  "versionName": "1.0.374",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.374/Pterodroid-1.0.374.apk",
+  "sha256": "aa804e03a0456bf4f55fe76666322930a98ec01f79dc1091902211336221d7d2",
+  "sizeBytes": 18589415,
+  "publishedAt": "2026-12-15",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: Add bottom sheets for actions, server actions, and filters",
+  "releaseNotes": "feat: add server flags preferences and console action mode",
   "changelog": [
-    "Implemented ActionsBottomSheet for displaying action tiles and rows.",
-    "Created ServerActionsSheet for server management actions with dynamic enabling.",
-    "Developed ServerFilterSheet for sorting and filtering server statuses.",
-    "Added unit tests for file sharing rules and server filter logic.",
-    "Implemented UI tests for ActionsBottomSheet, ServerActionsSheet, ServerFilterSheet, and ServerSwitcherSheet."
+    "Implemented ServerFlagsPreferences for managing pinned and favorite servers using DataStore.",
+    "Introduced ConsoleActionMode enum to differentiate between analyze and send actions.",
+    "Added unit tests for ConsoleActionMode functionality.",
+    "Enhanced chat message row tests to include retry button visibility based on retry capability.",
+    "Added tests for long text handling in user messages.",
+    "Created a new GitHub Action for auto-translating strings using Gemini API.",
+    "Updated dependencies in libs.versions.toml.",
+    "Added geminiGlowLayerAlphas unit test for alpha layer calculations.",
+    "Introduced chatComposerMorph function with corresponding unit tests."
   ]
 }

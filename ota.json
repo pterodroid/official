@@ -1,11 +1,11 @@
 {
-  "versionCode": 477,
-  "versionName": "1.0.377",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.377/Pterodroid-1.0.377.apk",
-  "sha256": "19b294930f26c2ddc645d3feef68d5338187c161e75990d5580dafbc739a7aa1",
-  "sizeBytes": 22208375,
+  "versionCode": 478,
+  "versionName": "1.0.378",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.378/Pterodroid-1.0.378.apk",
+  "sha256": "3f9831c43ed681d9594a682292f4c76c868a8bfd2371e3981361e181ecc9ee48",
+  "sizeBytes": 22208855,
   "publishedAt": "2026-12-15",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "Merge branches 'main' and 'main' of https://github.com/pterodroid/codebase",
+  "releaseNotes": "feat: update theme mode default to SYSTEM and enhance language handling",
   "changelog": []
 }

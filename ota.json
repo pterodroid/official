@@ -1,21 +1,11 @@
 {
-  "versionCode": 474,
-  "versionName": "1.0.374",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.374/Pterodroid-1.0.374.apk",
-  "sha256": "aa804e03a0456bf4f55fe76666322930a98ec01f79dc1091902211336221d7d2",
-  "sizeBytes": 18589415,
+  "versionCode": 475,
+  "versionName": "1.0.375",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.375/Pterodroid-1.0.375.apk",
+  "sha256": "f4cb4811ba0bd5a441a6eb92c9041c3f8155f01356d0077a3c792b57dedfe008",
+  "sizeBytes": 19271887,
   "publishedAt": "2026-12-15",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat: add server flags preferences and console action mode",
-  "changelog": [
-    "Implemented ServerFlagsPreferences for managing pinned and favorite servers using DataStore.",
-    "Introduced ConsoleActionMode enum to differentiate between analyze and send actions.",
-    "Added unit tests for ConsoleActionMode functionality.",
-    "Enhanced chat message row tests to include retry button visibility based on retry capability.",
-    "Added tests for long text handling in user messages.",
-    "Created a new GitHub Action for auto-translating strings using Gemini API.",
-    "Updated dependencies in libs.versions.toml.",
-    "Added geminiGlowLayerAlphas unit test for alpha layer calculations.",
-    "Introduced chatComposerMorph function with corresponding unit tests."
-  ]
+  "releaseNotes": "Merge branch 'main' of https://github.com/pterodroid/codebase",
+  "changelog": []
 }

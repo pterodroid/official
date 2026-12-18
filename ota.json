@@ -1,11 +1,15 @@
 {
-  "versionCode": 479,
-  "versionName": "1.0.379",
-  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.379/Pterodroid-1.0.379.apk",
-  "sha256": "85aa60b8d05783bc571f673c07d9c1993a10c8440dea5a94992db8fc2a7ac383",
-  "sizeBytes": 22229923,
-  "publishedAt": "2026-12-15",
+  "versionCode": 480,
+  "versionName": "1.0.380",
+  "apkUrl": "https://github.com/pterodroid/official/releases/download/v1.0.380/Pterodroid-1.0.380.apk",
+  "sha256": "6ed66e667351a8dbb117e1eb260bbe24445348c68ae53b2c8645fefa515aaa48",
+  "sizeBytes": 22653523,
+  "publishedAt": "2026-12-18",
   "minSupportedVersionCode": 0,
-  "releaseNotes": "feat(gemini): implement analysis history management and UI integration",
-  "changelog": []
+  "releaseNotes": "Add unit tests for Calagopus backend functionality",
+  "changelog": [
+    "Implement comprehensive unit tests for the Calagopus backend, covering panel capabilities, server detection, JSON parsing, diagnostics, server resource management, power commands, file operations, backup management, and startup variable handling.",
+    "Utilize MockWebServer to simulate API responses and validate interactions with the repository.",
+    "Ensure tests adhere to OpenAPI specifications and handle unsupported operations gracefully."
+  ]
 }
